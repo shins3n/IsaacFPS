@@ -18,6 +18,8 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameState="*res://Scripts/Globals/GameState.gd"
+DungeonGenerator="*res://Scripts/Globals/DungeonGenerator.gd"
+MiniMap="*res://Scenes/UI/Minimap.tscn"
 
 [input]
 

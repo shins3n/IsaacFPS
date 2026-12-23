@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://b0y0a77ri57oj"]
+[gd_scene load_steps=3 format=3 uid="uid://b0y0a77ri57oj"]
 
 [ext_resource type="Script" uid="uid://drlgsxbck2fwj" path="res://Scripts/MainMenu.gd" id="1_g18y6"]
+[ext_resource type="PackedScene" uid="uid://ceu0bqa5nolr0" path="res://Scenes/UI/Minimap.tscn" id="2_mjmdf"]
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -48,3 +49,6 @@ text = "Играть"
 [node name="QuitButton" type="Button" parent="Buttons"]
 layout_mode = 2
 text = "Выйти"
+
+[node name="MiniMapLayer" parent="." instance=ExtResource("2_mjmdf")]
+layout_mode = 1

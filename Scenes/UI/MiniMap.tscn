@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://ceu0bqa5nolr0"]
+
+[ext_resource type="Script" uid="uid://comwamftc2cv4" path="res://Scripts/Minimap.gd" id="1_gmagj"]
+
+[node name="MiniMap" type="Control"]
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 3
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -240.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 240.0
+grow_horizontal = 0
+script = ExtResource("1_gmagj")

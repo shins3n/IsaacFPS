@@ -77,5 +77,4 @@ visible = false
 mesh = SubResource("PlaneMesh_ktbn5")
 
 [node name="DoorToTest" parent="." instance=ExtResource("8_xfxxt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -14)
-target_scene = "res://Scenes/Rooms/TestRoom.tscn"
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -14.5)

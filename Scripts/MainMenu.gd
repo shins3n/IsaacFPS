@@ -12,8 +12,10 @@ func _ready() -> void:
 	quit_button.pressed.connect(_on_quit_pressed)
 
 func _on_play_pressed() -> void:
-	GameState.reset()  # Сброс прогресса комнат
-	get_tree().change_scene_to_file("res://Scenes/Rooms/StartRoom.tscn")
+	GameState.reset()
+	DungeonGenerator.generate()
+	DungeonGenerator.current_coord = Vector2i(0, 0)
+	get_tree().change_scene_to_file(DungeonGenerator.get_current_room_path())
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()
